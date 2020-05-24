@@ -1,5 +1,4 @@
-The "voiceware" component on the Millennium payphone is what provides the audible prompts to the user, including certain call progress tones.  This data is stored seperately from the firmware, usually on different EEPROM chips which are located on the control board of the payphone.  The data is then processed for playback through, for example, an NEC upd7759 IC.  The data sheet can be found here:
-https://github.com/armeniki/Nortel-Millennium/blob/master/Documentation/voiceware/uPD775x%20User%20Guide.pdf
+The "voiceware" component on the Millennium payphone is what provides the audible prompts to the user, including certain call progress tones.  This data is stored seperately from the firmware, usually on different EEPROM chips which are located on the control board of the payphone.  The data is then processed for playback through, for example, an NEC upd7759 IC.  The data sheet can be found [here](https://github.com/armeniki/Nortel-Millennium/blob/master/Documentation/voiceware/uPD775x%20User%20Guide.pdf).
 
 During initial production, the voice prompts were record using NEC's speech analysis and emulation tools, the NV-300 and NV-310, respectively.  This is why the data stored on the voiceware chip is recorded in a non-conventional manner.
 
