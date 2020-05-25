@@ -1,1 +1,1 @@
-Welcome to the Nortel-Millennium wiki!
+Please select a topic from the menu on the right ->
