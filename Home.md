@@ -1,1 +1,1 @@
-**# Select a topic from the menu.**
+### Select a topic from the menu on the right.
